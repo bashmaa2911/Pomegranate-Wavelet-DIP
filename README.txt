@@ -44,3 +44,18 @@ NOTE
 This version uses a white/light dashboard theme and intentionally excludes
 classification evaluation metrics and performance-metric pages. It is an
 image-processing dashboard project.
+# Pomegranate Wavelet-Based Image Processing
+
+**Live Demo:** https://pomegranate-wavelet-dip.streamlit.app/
+
+**GitHub Repository:** https://github.com/bashmaa2911/Pomegranate-Wavelet-DIP
+
+An interactive Digital Image Processing dashboard using wavelet analysis.
+
+## Project Modules
+1. Image Acquisition
+2. Preprocessing and Enhancement
+3. Wavelet Analysis
+4. Image Segmentation
+5. Feature Extraction
+6. Results and Export
