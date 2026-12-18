@@ -59,3 +59,12 @@ An interactive Digital Image Processing dashboard using wavelet analysis.
 4. Image Segmentation
 5. Feature Extraction
 6. Results and Export
+
+
+## Dataset Download
+
+The pomegranate image dataset used in this project is available here:
+
+[Download Pomegranate Dataset (117 MB)](https://github.com/bashmaa2911/Pomegranate-Wavelet-DIP/releases/download/v1.0-dataset/archive.zip)
+
+**Dataset Release:** v1.0-dataset
